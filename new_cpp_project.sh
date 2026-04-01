@@ -101,7 +101,7 @@ done
 cat <<EOF > "${PROJECT_PATH}/compile.sh"
 #!/bin/sh
 
-cmake -DCMAKE_BUILD_TYPE=$1 -B build && cd build && make
+cmake -DCMAKE_BUILD_TYPE=\$1 -B build && cd build && make
 EOF
 chmod +0755 "${PROJECT_PATH}/compile.sh"
 
