@@ -27,7 +27,7 @@ add_vscode_files(){
         {
             "name": "(gdb) Debug Launch",
             "type": "cppdbg",
-            "cwd": "${workspaceFolder}/build",
+            "cwd": "\${workspaceFolder}/build",
             "preLaunchTask": "Compile Debug",
             "MIMode": "gdb",
             "stopAtEntry": false,
@@ -36,7 +36,7 @@ add_vscode_files(){
             "externalConsole": false,
             "miDebuggerPath": "/usr/bin/gdb",
             "request": "launch",
-            "program": "${workspaceRoot}/build/debug/SDL2_Game",
+            "program": "\${workspaceRoot}/build/debug/SDL2_Game",
             "setupCommands": [
                 {
                     "description": "Enable pretty-printing for gdb",
@@ -60,13 +60,13 @@ EOF
     "tasks": [
         {
             "label": "Compile Debug",
-            "command": "${workspaceFolder}/compile.sh",
+            "command": "\${workspaceFolder}/compile.sh",
             "type": "shell",
             "args": [
                 "Debug"
             ],
             "problemMatcher": [
-                "$gcc"
+                "\$gcc"
             ],
             "group": {
                 "kind": "build",
