@@ -36,7 +36,7 @@ add_vscode_files(){
             "externalConsole": false,
             "miDebuggerPath": "/usr/bin/gdb",
             "request": "launch",
-            "program": "\${workspaceRoot}/build/debug/SDL2_Game",
+            "program": "\${workspaceRoot}/build/debug/${PROJECT_NAME}",
             "setupCommands": [
                 {
                     "description": "Enable pretty-printing for gdb",
